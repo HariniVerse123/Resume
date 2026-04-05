@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #020617;
+    color: white;
+}
+
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px;
+}
+
+.hero span {
+    color: cyan;
+}
+
+section {
+    padding: 60px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background: cyan;
+    color: black;
+    padding: 8px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.bar {
+    background: #1e293b;
+    height: 10px;
+}
+
+.bar div {
+    background: cyan;
+    height: 100%;
+}
